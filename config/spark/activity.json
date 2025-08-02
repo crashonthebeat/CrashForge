@@ -1,0 +1,41 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "CrashtheTerrible",
+      "uniqueId": "aac0cbd6-d020-4e8c-aac9-44f0ac805773"
+    },
+    "time": 1753598178027,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/UxEgPhGR4J"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "CrashtheTerrible",
+      "uniqueId": "aac0cbd6-d020-4e8c-aac9-44f0ac805773"
+    },
+    "time": 1753598162572,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/MqsGkDmZAb"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "CrashtheTerrible",
+      "uniqueId": "aac0cbd6-d020-4e8c-aac9-44f0ac805773"
+    },
+    "time": 1753597954323,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/GE3D6nkO7l"
+    }
+  }
+]
